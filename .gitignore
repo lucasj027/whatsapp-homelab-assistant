@@ -1,0 +1,66 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*credential*
+*credentials*
+*secret*
+*token*
+
+# Local runtime data
+data/
+postgres/
+sqlserver/
+volumes/
+storage/
+backups/
+backup/
+*.backup
+*.backup-*
+*.bak
+*.dump
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs and crash dumps
+*.log
+*.journal
+*.pid
+*.opts
+*.gdmp
+core.*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node/n8n local artifacts
+node_modules/
+.n8n/
+n8nEventLog*.log
+
+# Docker local overrides
+docker-compose.override.yml
+docker-compose.local.yml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.tmp
+*.temp
